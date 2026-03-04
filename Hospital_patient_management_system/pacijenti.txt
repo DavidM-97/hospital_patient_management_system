@@ -1,0 +1,12 @@
+Jovan|Jovanovic|2601997228642|26,1,1997|Depresija|ekg01.txt
+Miklos|Aleksandar|123456789|19,10,1996|Sleep apnea|ekg02.txt
+Boško|Radanovic|112233445566|13,9,1997|Leukemija|ekg06.txt
+Dino|Suboticki|1356891417|9,2,1997|Ciroza jetre|nema
+Melvin|Danijali|987654321|2,7,1992|Sida|ekg09.txt
+Ljubomir|Pantic|44455566777|2,1,1958|Upala pluca|nema
+Mirko|Radisavljev|789456789|15,9,1960|Alergija|nema
+Damir|Ferhatovic|456456456|12,4,1997|Narkoman|gagi.txt
+Damjan|Palikuca|5522552255|6,5,1996|Angina|nema
+Zeljko|Gagarin|112233665544|3,10,1971|Alkoholicar|nema
+
+

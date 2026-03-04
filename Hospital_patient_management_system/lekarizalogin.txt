@@ -1,0 +1,4 @@
+Borko:Maljkovic|drborko:doktor1
+Milan:Milanovic|drmilan:doktor2
+Jovana:Jovanovic|drjovana:doktorka1
+Miroslav:Jovic|drjovic:doktor3
